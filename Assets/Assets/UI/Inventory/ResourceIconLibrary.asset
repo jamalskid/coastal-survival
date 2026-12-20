@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f18b70d560d47c41a4bebca3cd5d385, type: 3}
+  m_Name: ResourceIconLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::ResourceIconLibrary
+  icons:
+  - {fileID: 21300000, guid: 2a75cd47674becd48850072e702a58cd, type: 3}
+  - {fileID: 21300000, guid: 38469abd05e2c414c84fceafa7aa60d5, type: 3}
+  - {fileID: 21300000, guid: f7fd7bc5c56c83840a3c4a382b182fca, type: 3}
+  - {fileID: 21300000, guid: c5b26373f2b7c0f4f8009f71a19777ce, type: 3}
+  - {fileID: 21300000, guid: bb8414664d0c00d4dacdbbb0287ba618, type: 3}
+  - {fileID: 21300000, guid: 6c504369abf9bbc4a8986ba6e5801aba, type: 3}
+  - {fileID: 21300000, guid: 41866b9e7b6783941a855db37f490b20, type: 3}
+  - {fileID: 21300000, guid: b78be7c302eec3046b3124237cff19b5, type: 3}
+  - {fileID: 21300000, guid: cef40c7e85c6ca8429f9b77ee9b9484a, type: 3}
+  - {fileID: 21300000, guid: 107e81cd57404d1418fa4ffa82952aa8, type: 3}
+  - {fileID: 21300000, guid: a1d1649caa842c742816c5f2cfb64320, type: 3}
+  - {fileID: 21300000, guid: d2aa709cfdc074047beff4923c578120, type: 3}
+  - {fileID: 21300000, guid: 4a8f56390717d754ab1bc6cb9791788b, type: 3}
+  - {fileID: 21300000, guid: 4c672bf10a34e534584187388a2faffc, type: 3}
+  - {fileID: 21300000, guid: e6842d6f1559fab42b98d92493c12a63, type: 3}

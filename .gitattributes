@@ -1,0 +1,8 @@
+* text=auto
+*.cs text
+*.meta text
+*.unity text
+*.prefab text
+*.fbx binary
+*.png binary
+*.ttf binary
